@@ -3,7 +3,7 @@
 
 # Objective
 
-The goal of this lab is to install and set up the SIFT Workstation (SANS Investigative Forensic Toolkit) inside a virtual machine environment and become familiar with basic Linux operations and forensic tools. and is going to be helpful for our futur labs that i will walk you through
+The goal of this lab is to install and set up the SIFT Workstation (SANS Investigative Forensic Toolkit) inside a virtual machine environment and become familiar in futur labs with basic Linux operations, forensic tools and use cases.
 
 SIFT is commonly used in digital forensics investigations for analyzing:
 
